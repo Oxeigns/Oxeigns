@@ -1,53 +1,52 @@
-<h1 align="center">Hi, I'm Yash Samrat 👋</h1>
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="Yash Samrat — Python, automation, backend" width="100%" />
+</div>
+
+<h1 align="center">Hi, I'm Yash 👋</h1>
 
 <p align="center">
-  Python developer focused on Telegram bots, automation, and practical backend tools.
+  <strong>Python developer building Telegram bots, automation, and practical backend tools.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Oxeigns">GitHub</a> •
-  <a href="https://t.me/oxeign">Telegram</a>
+  <a href="https://github.com/Oxeigns"><img src="https://img.shields.io/badge/GitHub-Oxeigns-181717?style=for-the-badge&logo=github" alt="GitHub: Oxeigns" /></a>
+  <a href="https://t.me/oxeign"><img src="https://img.shields.io/badge/Telegram-Message%20me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram" /></a>
 </p>
 
-## About me
+---
 
-- Building automation tools and Telegram applications with Python
-- Interested in bot architecture, moderation systems, databases, and deployment
-- Improving reliability, documentation, testing, and maintainability across my projects
-- Open to learning, collaboration, and useful open-source work
+### What I build
 
-## Featured projects
+I like turning everyday problems into useful, dependable software. Most of my work is around:
 
-| Project | Description | Stack |
+- Telegram bots, moderation systems, and group-management tools
+- Automation and backend services, from data storage to deployment
+- Making projects easier to maintain with clear docs and thoughtful testing
+
+### Featured projects
+
+| Project | What it does | Built with |
 | --- | --- | --- |
-| [Guard](https://github.com/Oxeigns/Guard) | Telegram moderation bot with configurable group-management tools | Python, Pyrogram, MongoDB |
-| [Ping](https://github.com/Oxeigns/Ping) | Moderation and auto-cleanup bot with persistent configuration | Python, Pyrogram, MongoDB |
-| [Game](https://github.com/Oxeigns/Game) | Telegram game, economy, and moderation platform | Python, aiogram, SQLAlchemy |
-| [Rose](https://github.com/Oxeigns/Rose) | Modular Telegram bot with polling and webhook deployment modes | Python, Pyrogram, FastAPI |
+| [Guard](https://github.com/Oxeigns/Guard) | Configurable moderation and group-management bot | Python · Pyrogram · MongoDB |
+| [Ping](https://github.com/Oxeigns/Ping) | Moderation bot with persistent settings and auto-cleanup | Python · Pyrogram · MongoDB |
+| [Game](https://github.com/Oxeigns/Game) | Telegram game, economy, and moderation platform | Python · aiogram · SQLAlchemy |
+| [Rose](https://github.com/Oxeigns/Rose) | Modular bot with polling and webhook deployment | Python · Pyrogram · FastAPI |
 
-## Tech
+### Toolbox
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bots" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Pyrogram-2C9FD6?style=flat-square&logo=telegram&logoColor=white" alt="Pyrogram" />
+  <img src="https://img.shields.io/badge/aiogram-2CA5E0?style=flat-square&logo=telegram&logoColor=white" alt="aiogram" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</p>
-
-## GitHub activity
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Oxeigns&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oxeigns&layout=compact&hide_border=true" alt="Top languages" />
 </p>
 
 ---
 
 <p align="center">
-  <i>Building useful tools, one clean commit at a time.</i>
+  <em>Building useful tools, one clean commit at a time.</em>
 </p>
